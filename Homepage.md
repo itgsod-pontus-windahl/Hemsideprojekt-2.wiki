@@ -23,3 +23,7 @@ http://i.imgur.com/7B2H0bD.jpg?1
 
 1.4 CRAP, Rule of Thirds & Målgruppsanpassning
 
+Crap är en förkortning för fyra olika design stilar, C som är första bokstaven i crap betyder kontrast och innebär vad som kommer vara fetstill. Och i min hemsida kommer jag använda mig av fetstill på ord som "Frågor" "Svar" osv, ord som gör det enkelt att hitta det man söker.R i crap tänkte jag använda mig av i layouten att alla rubriker alla texter är i samma storlek, Så inte allt ser konstigt ut. A i Crap står för Alignment och betyder hållbarheten i hemsidan. Jag tänkte göra min hemsida så enkel som möjligt för kunden så det inte behöver tänka så mycket utan det är så enkelt som möjligt. P i Crap betyder Närhet och betyder att kunden ska hitta viktig information snabbt och enkelt, därför har jag tänkt mig att ha all viktig information längst ner på varje sida, där alla uppgifter står så att det blir så enkelt som möjligt för dom att hitta.
+
+1.4 Flödescchema / Sitemap
+http://imgur.com/TkM9HwH
